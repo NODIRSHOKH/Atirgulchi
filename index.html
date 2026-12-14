@@ -87,7 +87,15 @@ footer{background:#193a2b;color:white;padding:40px 7%;text-align:center;line-hei
   <a href="#products">Atirgullar</a>
   <a href="#about">Biz haqimizda</a>
  </nav>
- <button class="primary" onclick="openCart()">🛒 Savat <span id="count">0</span></button>
+<div style="display:flex;gap:8px;align-items:center">
+  <button class="primary" onclick="openCart()">
+    🛒 Savat <span id="count">0</span>
+  </button>
+
+  <button class="admin" onclick="openAdmin()">
+    ⚙️ Admin
+  </button>
+</div>
 </header>
 
 <div class="hero" id="home">
